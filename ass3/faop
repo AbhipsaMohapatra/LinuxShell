@@ -1,0 +1,10 @@
+echo "Enter 2 floating point numbers a b"
+read a
+read b
+echo -e "$a + $b = `echo "scale=3; $a + $b"|bc -l`"
+echo -e "$a - $b = `echo "scale=3; $a - $b"|bc -l`"
+echo -e "$a * $b = `echo "scale=3; $a * $b"|bc -l`"
+echo -e "$a / $b = `echo "scale=3; $a / $b"|bc -l`"
+
+
+

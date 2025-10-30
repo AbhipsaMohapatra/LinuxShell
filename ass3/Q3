@@ -1,0 +1,10 @@
+echo -e "Enter the basic salary"
+read bs
+ds=$(echo $bs \* 0.4 | bc)
+
+hra=$(echo $bs \* 0.3 | bc)
+
+ans=$(echo $bs + $ds + $hra | bc)
+echo "$ans"
+
+

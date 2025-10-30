@@ -1,0 +1,28 @@
+echo "Enter the day"
+read day
+case $day in
+	sunday)
+	      echo "Today is holiday"
+	      ;;
+	[mM]onday|MONDAY)
+	      echo "class at 10 A.M"
+	      ;;
+	[tT]uesday|TUESDAY)
+	      echo "class at 11 AM "
+	      ;;
+	wednesday)
+	      echo "class at 11 Am"
+	      ;;
+	thrusday)
+	      echo "class at 2"
+	      ;;
+	friday)
+	      echo "class at 4 eve"
+	      ;;
+	saturday)
+	      echo  "class at eve 4"
+	      ;;
+	*)
+	      echo "Try again"
+	      esac
+	                                                  

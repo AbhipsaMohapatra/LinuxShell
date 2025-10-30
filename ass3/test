@@ -1,0 +1,7 @@
+if  cp $1 $2 
+then 
+    echo "Copy successful"
+    cat $2
+else
+    echo "Copy is failed"
+fi        

@@ -1,0 +1,12 @@
+echo "Enter the selling and cost price"
+read sp
+read cp
+if [ $sp -gt $cp ]
+then 
+    profit=$(echo $sp - $cp | bc)
+    echo "Profit = $profit"
+else
+    loss=$(echo $cp - $sp | bc)
+    echo "Loss = $loss"
+fi      
+

@@ -1,0 +1,10 @@
+echo -e "Enter 2 numbers"
+read a
+read b
+echo -e "$a + $b = `expr $a + $b`"
+echo -e "$a - $b = `expr $a - $b`"
+echo -e "$a * $b = `expr $a \* $b`"
+echo -e "$a / $b = `expr $a \/ $b`"
+echo -e "$a % $b = `expr $a \% $b`"
+
+

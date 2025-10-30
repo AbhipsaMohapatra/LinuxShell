@@ -1,0 +1,20 @@
+echo "enter a character"
+read ch
+
+case $ch in 
+[a-z])
+     echo "Lower case"
+     ;;
+[A-Z])
+     echo "Upper case"
+     ;;
+[0-9])
+     echo "Digits"
+     ;;
+?)
+    echo "Special Symbol"
+    ;;     
+*)
+    echo "More than one character "
+    ;;
+    esac     
